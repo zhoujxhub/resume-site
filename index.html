@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>秦风 · AI 应用工程师</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+
+<!-- 开场动画遮罩 -->
+<div class="intro-mask" id="introMask">
+  <div class="intro-logo">
+    <svg viewBox="0 0 100 100" class="intro-svg">
+      <defs>
+        <linearGradient id="introGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1"/>
+          <stop offset="100%" style="stop-color:#a371f7;stop-opacity:1"/>
+        </linearGradient>
+      </defs>
+      <circle cx="50" cy="50" r="42" fill="none" stroke="url(#introGrad)" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="50" cy="50" r="28" fill="none" stroke="#24292f" stroke-width="2" stroke-dasharray="4 6"/>
+      <text x="50" y="58" text-anchor="middle" font-size="22" font-weight="800" fill="url(#introGrad)">秦</text>
+    </svg>
+  </div>
+  <div class="intro-ring"></div>
+  <div class="intro-ring r2"></div>
+  <div class="intro-text">加载中 · LOADING</div>
+</div>
+
+<!-- 滚动进度条 -->
+<div id="scroll-progress"></div>
+
+<!-- 粒子背景 -->
+<canvas id="particles"></canvas>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">秦风<span>.</span>dev</div>
+    <ul class="nav-links">
+      <li><a href="index.html">🏠 实习故事</a></li>
+      <li><a href="resume.html">📄 简历</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ Hero ============ -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="floating-badge fb-1">🚀 4 个月大厂 AI 实习</div>
+    <div class="floating-badge fb-2">🧠 RAG 工程化落地</div>
+    <div class="floating-badge fb-3">💼 可即到岗</div>
+
+    <div class="hero-text">
+      <div class="hero-badge">⚡ 大厂 AI 助手团队 · 2026.08 – 12</div>
+      <h1>
+        从 Java CRUD 到 <br>
+        <span class="gradient-text" data-typewriter="AI 应用工程师 🤖">AI 应用工程师</span>
+      </h1>
+      <p class="hero-sub">
+        秦风。在大厂 AI 助手团队做了四个月——
+        badcase 归因、评估体系、竞品调研，最后自己用 Spring Boot 3 + Redis Stack 搭了一套
+        RAG 问答后端，混合检索命中率 61% → 84%。这里是我踩过的坑、练出的手。
+      </p>
+      <div class="hero-actions">
+        <a href="resume.html" class="btn btn-primary">📄 查看完整简历 →</a>
+      </div>
+    </div>
+    <div class="hero-visual tilt-card">
+      <div class="hv-tag">INTERNSHIP · 2026</div>
+      <div class="hv-num counter" data-target="4">0</div>
+      <div class="hv-desc">个月 · 1 个电商 AI 助手产品 · 1300+ badcase · N 个凌晨两点的 bug</div>
+      <div class="hv-bottom">
+        <span class="hv-chip">RAG</span>
+        <span class="hv-chip">Spring Boot 3</span>
+        <span class="hv-chip">Redis Stack</span>
+        <span class="hv-chip">DeepSeek</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Vibe Coding 效率引擎 ============ -->
+<section id="vibe">
+  <div class="container">
+    <h2 class="section-title reveal">⚡ Vibe Coding：用 AI 做效率引擎</h2>
+    <div class="section-subtitle">实习 4 个月写了 12 个脚本 / 工具，把重复劳动干成零，把 3 小时的活压到 10 分钟</div>
+    <div class="vibe-grid">
+
+      <div class="vibe-card glow-card tilt-card reveal delay-1">
+        <div class="vibe-card-head">
+          <span class="vibe-emoji">🔍</span>
+          <span class="vibe-lang">Python</span>
+        </div>
+        <div class="vibe-title">Badcase 自动归因</div>
+        <div class="vibe-desc">批量分析 badcase 文本，自动归类到 4 类根因（知识缺失 / 召回不准 / 意图偏差 / 兜底生硬），每周一早上生成归因报告推飞书</div>
+        <div class="vibe-meta">
+          <span class="vibe-stat">3 小时 → <b class="gradient-text">10 分钟</b></span>
+          <span class="vibe-badge">飞书 OpenAPI</span>
+        </div>
+      </div>
+
+      <div class="vibe-card glow-card tilt-card reveal delay-2">
+        <div class="vibe-card-head">
+          <span class="vibe-emoji">📊</span>
+          <span class="vibe-lang">Python</span>
+        </div>
+        <div class="vibe-title">评测集自动构建</div>
+        <div class="vibe-desc">从线上 query 日志里按分布比例抽样，AI 辅助生成标注，自动生成 v1.x 评测集。之前要手工从几百条里挑 200 条，现在一键搞定</div>
+        <div class="vibe-meta">
+          <span class="vibe-stat">3 天 → <b class="gradient-text">半天</b></span>
+          <span class="vibe-badge">数据清洗</span>
+        </div>
+      </div>
+
+      <div class="vibe-card glow-card tilt-card reveal delay-3">
+        <div class="vibe-card-head">
+          <span class="vibe-emoji">🎯</span>
+          <span class="vibe-lang">Shell</span>
+        </div>
+        <div class="vibe-title">竞品自动跑批</div>
+        <div class="vibe-desc">用脚本批量调 5 个大模型 API，相同 query 一次性跑出回答，自动生成对比 Markdown 表格。之前要一个个手动测，1 小时 → 10 秒</div>
+        <div class="vibe-meta">
+          <span class="vibe-stat">5 款模型 · <b class="gradient-text">一键跑</b></span>
+          <span class="vibe-badge">API 批处理</span>
+        </div>
+      </div>
+
+      <div class="vibe-card glow-card tilt-card reveal delay-4">
+        <div class="vibe-card-head">
+          <span class="vibe-emoji">⚡</span>
+          <span class="vibe-lang">Lua + Redis</span>
+        </div>
+        <div class="vibe-title">数据核对流水线</div>
+        <div class="vibe-desc">飞书 OpenAPI + Redis Lua 脚本做幂等去重，批量回写核对结果。单轮核对从翻文档 → 手动回填 → 飞书通知，全链路串起来</div>
+        <div class="vibe-meta">
+          <span class="vibe-stat">80% 提速 · <b class="gradient-text">零手动</b></span>
+          <span class="vibe-badge">幂等 / 去重</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="vibe-summary reveal">
+      💡 核心理念：<b>能让 AI 写的脚本就不让人写；能批处理的事就不手动；幂等 + 可重跑 > 一次跑通</b>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 项目展示 ============ -->
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title reveal">我的项目</h2>
+    <div class="section-subtitle">三个 AI 工程化项目——场景化、有数据、可跑通，不是玩具 Demo</div>
+    <div class="projects">
+
+      <div class="project-card tilt-card reveal delay-1">
+        <div class="project-cover pc-2">🛒</div>
+        <div class="project-body">
+          <h3 class="project-title">AI 电商智能导购系统</h3>
+          <p class="project-brief">多轮召回（参数过滤 + 向量语义 + 热门硬召回）→ RRF 融合 k=60 → LLM 生成结构化推荐卡片。SKU 库 3000+ 商品，混合检索命中率 61% → 84%。</p>
+          <div class="project-stacks">
+            <span class="stack-chip">Spring Boot 3</span>
+            <span class="stack-chip">Redis Stack</span>
+            <span class="stack-chip">DeepSeek API</span>
+            <span class="stack-chip">MySQL</span>
+          </div>
+          <a href="https://github.com/your-github" target="_blank" class="project-link">🔗 GitHub 仓库（开发中）</a>
+        </div>
+      </div>
+
+      <div class="project-card tilt-card reveal delay-2">
+        <div class="project-cover pc-1">⚙️</div>
+        <div class="project-body">
+          <h3 class="project-title">Prompt 自动化工程平台</h3>
+          <p class="project-brief">录入 Prompt 模板 + 测试集 → 多模型并发跑批 → 自动评估（JSON Schema + LLM-as-judge + 关键词覆盖）→ 生成对比报告。Prompt 版本 diff 自动追踪效果。</p>
+          <div class="project-stacks">
+            <span class="stack-chip">Spring Boot 3</span>
+            <span class="stack-chip">Redis</span>
+            <span class="stack-chip">Vue 3</span>
+            <span class="stack-chip">多模型 API</span>
+          </div>
+          <a href="https://github.com/your-github" target="_blank" class="project-link">🔗 GitHub 仓库（开发中）</a>
+        </div>
+      </div>
+
+      <div class="project-card tilt-card reveal delay-3">
+        <div class="project-cover pc-3">🎙️</div>
+        <div class="project-body">
+          <h3 class="project-title">AI 会议纪要自动生成</h3>
+          <p class="project-brief">Whisper 转写 + LLM 结构化摘要（要点 / 待办 / 决策），说话人分离 + 待办自动抽取（正则 + LLM 结合），支持增量生成和 Markdown / PDF 导出。</p>
+          <div class="project-stacks">
+            <span class="stack-chip">Spring Boot 3</span>
+            <span class="stack-chip">Whisper</span>
+            <span class="stack-chip">DeepSeek API</span>
+            <span class="stack-chip">MySQL</span>
+          </div>
+          <a href="https://github.com/your-github" target="_blank" class="project-link">🔗 GitHub 仓库（开发中）</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 实习故事时间线 ============ -->
+<section style="position:relative;">
+  <div class="container">
+    <h2 class="section-title reveal">实习故事：四个月的成长时间线</h2>
+    <div class="section-subtitle">点击节点展开/收起，看我每个月在做什么、想什么</div>
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">1</div>
+        <div class="timeline-date">2026.08 · 第一周</div>
+        <div class="timeline-title">入职：我以为是做"AI 产品经理"</div>
+        <div class="timeline-desc">
+          第一天拿到了 badcase 专项 bitable，里面躺着上千条用户会话记录。Leader 说："先去看 200 条 badcase，
+          告诉我哪里坏了、为什么坏。"那一刻我才意识到——AI 产品经理不是写 PRD 就完了，要蹲在代码和数据里找根因。
+          之前以为 RAG 就是"文档 + 向量 + 模型"，看完 badcase 才发现召回不准、Prompt 不控、兜底生硬这些问题
+          每一个都能让用户直接关掉 App。
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">2</div>
+        <div class="timeline-date">2026.09 · 第一个月</div>
+        <div class="timeline-title">评估体系：原来 AI 效果可以用量表打</div>
+        <div class="timeline-desc">
+          团队有一套 0~2 分三档评分制，单轮看 4 个维度（准确性 / 相关性 / 全面性 / 可读性），
+          多轮看另外 4 个（长短期记忆 / 多意图识别 / 任务完成度 / 多轮流畅性）。
+          我参与了人工打分，第一次知道"怎么才算 AI 答得好"不是靠感觉，是有量化标准的。
+          评测集还要遵循「同源同分布」——query 分布要跟线上真实用户一致，不能随便凑 200 条。
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">3</div>
+        <div class="timeline-date">2026.10 · 第二个月</div>
+        <div class="timeline-title">badcase 归因：归纳出 4 类高频根因</div>
+        <div class="timeline-desc">
+          跑了 1300+ 条 badcase，归纳出：知识缺失（35%）、召回不准（28%）、意图偏差（22%）、兜底生硬（15%）。
+          最头疼的是"知识缺失"——电商政策变了但知识库没更新。我按「影响用户量 × 修复成本」排序，
+          给研发推了 5 项高优先级需求，都进了迭代排期。这时候我意识到，AI 产品经理要"翻译"——
+          把用户说的"AI 答非所问"翻译成研发能懂的"召回层 top-5 中没有正确片段 + Prompt 没有兜底分支"。
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">4</div>
+        <div class="timeline-date">2026.11 · 第三个月</div>
+        <div class="timeline-title">竞品调研：5+ 款 AI 的真实回答对比</div>
+        <div class="timeline-desc">
+          用真实用户 query 去测豆包、DeepSeek、通义千问、Kimi、文心一言——比如"A 品牌 Pro X1 vs B 品牌 Air 15
+          对比"、"推荐 5000 元轻薄本"。每款都有答得好和答得蠢的地方。
+          对比完最大的收获：纯大模型答电商问题容易瞎编，**必须用知识库 RAG 先查再答**，
+          答案能附上原文引用才靠谱。还看了团队的 Harness Engineering + Loop Engineering 架构文档，
+          理解 LeadAgent / SubAgent 的分工——Agent 不是套个工具就完事了，要有目标校验和失败回退。
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">5</div>
+        <div class="timeline-date">2026.12 · 第四个月</div>
+        <div class="timeline-title">动手做：我自己搭了一套 RAG 问答后端</div>
+        <div class="timeline-desc">
+          看完竞品和团队的评估体系，我用 Spring Boot 3 + Redis Stack + DeepSeek API 自己搭了一套：
+          PDF 解析 → BGE-M3 向量化 → BM25 + 向量混合召回 → RRF（k=60）融合 → cross-encoder 重排 → 组装 Prompt 调模型。
+          自建了 200 条 QA 评测集，命中率从纯向量的 61% 提到混合检索的 84%。
+          踩坑记录在下面的博客里，包括 RRF k 值怎么调、重排超时怎么处理、换向量模型为什么要重建索引。
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 技能条 ============ -->
+<section class="skills-section">
+  <div class="container">
+    <h2 class="section-title reveal">技能图谱</h2>
+    <div class="section-subtitle">按类别分，括号里是我真正用来做过项目的东西</div>
+    <div class="skills-grid">
+
+      <div class="skill-group reveal delay-1">
+        <div class="skill-group-title">☕ JAVA 后端</div>
+        <div class="skill-list">
+          <div class="skill-row"><span class="skill-name">Spring Boot 3</span><div class="skill-bar"><div class="skill-bar-fill" data-level="95"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Java 21</span><div class="skill-bar"><div class="skill-bar-fill" data-level="90"></div></div></div>
+          <div class="skill-row"><span class="skill-name">MySQL</span><div class="skill-bar"><div class="skill-bar-fill" data-level="85"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Redis</span><div class="skill-bar"><div class="skill-bar-fill" data-level="88"></div></div></div>
+          <div class="skill-row"><span class="skill-name">并发编程</span><div class="skill-bar"><div class="skill-bar-fill" data-level="78"></div></div></div>
+          <div class="skill-row"><span class="skill-name">JVM 基础</span><div class="skill-bar"><div class="skill-bar-fill" data-level="70"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal delay-2">
+        <div class="skill-group-title">🤖 AI 应用工程</div>
+        <div class="skill-list">
+          <div class="skill-row"><span class="skill-name">RAG 全链路</span><div class="skill-bar"><div class="skill-bar-fill" data-level="92"></div></div></div>
+          <div class="skill-row"><span class="skill-name">混合召回 + RRF</span><div class="skill-bar"><div class="skill-bar-fill" data-level="88"></div></div></div>
+          <div class="skill-row"><span class="skill-name">重排 (cross-encoder)</span><div class="skill-bar"><div class="skill-bar-fill" data-level="82"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Prompt 工程</span><div class="skill-bar"><div class="skill-bar-fill" data-level="80"></div></div></div>
+          <div class="skill-row"><span class="skill-name">DeepSeek API</span><div class="skill-bar"><div class="skill-bar-fill" data-level="90"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Agent 架构（了解）</span><div class="skill-bar"><div class="skill-bar-fill" data-level="65"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal delay-3">
+        <div class="skill-group-title">🗄️ 数据 & 工具链</div>
+        <div class="skill-list">
+          <div class="skill-row"><span class="skill-name">SQL</span><div class="skill-bar"><div class="skill-bar-fill" data-level="85"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Python 脚本</span><div class="skill-bar"><div class="skill-bar-fill" data-level="72"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Git / GitHub</span><div class="skill-bar"><div class="skill-bar-fill" data-level="88"></div></div></div>
+          <div class="skill-row"><span class="skill-name">JMeter 压测</span><div class="skill-bar"><div class="skill-bar-fill" data-level="75"></div></div></div>
+          <div class="skill-row"><span class="skill-name">飞书 OpenAPI</span><div class="skill-bar"><div class="skill-bar-fill" data-level="80"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Maven</span><div class="skill-bar"><div class="skill-bar-fill" data-level="90"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal delay-4">
+        <div class="skill-group-title">🎯 产品视角</div>
+        <div class="skill-list">
+          <div class="skill-row"><span class="skill-name">badcase 归因</span><div class="skill-bar"><div class="skill-bar-fill" data-level="90"></div></div></div>
+          <div class="skill-row"><span class="skill-name">AI 评估体系</span><div class="skill-bar"><div class="skill-bar-fill" data-level="85"></div></div></div>
+          <div class="skill-row"><span class="skill-name">竞品分析</span><div class="skill-bar"><div class="skill-bar-fill" data-level="82"></div></div></div>
+          <div class="skill-row"><span class="skill-name">电商 AI 问答</span><div class="skill-bar"><div class="skill-bar-fill" data-level="88"></div></div></div>
+          <div class="skill-row"><span class="skill-name">需求拆解</span><div class="skill-bar"><div class="skill-bar-fill" data-level="78"></div></div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI 能力矩阵（新增） ============ -->
+<section style="position:relative;">
+  <div class="container">
+    <h2 class="section-title reveal">🧠 AI 能力矩阵</h2>
+    <div class="section-subtitle">不是空喊"我懂 AI"，下面每一条都有我亲手做过的项目 / 实习实践支撑</div>
+
+    <!-- ============ RAG 全链路可视化 ============ -->
+    <div class="ai-block reveal">
+      <div class="ai-block-title">
+        <span class="ai-block-emoji">🔗</span> RAG 全链路理解深度
+        <span class="ai-block-tag">亲手搭过</span>
+      </div>
+      <div class="ai-block-desc">
+        从 61% 到 84%，每一层都调过参数。面试问"为什么这样设计"，我能答出取舍理由。
+      </div>
+
+      <!-- 流程链路图 -->
+      <div class="rag-flow">
+        <div class="rag-node reveal delay-1">
+          <div class="rag-node-num">1</div>
+          <div class="rag-node-name">PDF 解析</div>
+          <div class="rag-node-detail">pdfplumber<br>表格 + 正文分离</div>
+        </div>
+        <div class="rag-arrow reveal delay-1">→</div>
+        <div class="rag-node reveal delay-2">
+          <div class="rag-node-num">2</div>
+          <div class="rag-node-name">分块策略</div>
+          <div class="rag-node-detail">512 token / 重叠 64<br>RecursiveCharacter</div>
+        </div>
+        <div class="rag-arrow reveal delay-2">→</div>
+        <div class="rag-node reveal delay-3">
+          <div class="rag-node-num">3</div>
+          <div class="rag-node-name">混合召回</div>
+          <div class="rag-node-detail">BM25 + 向量 top-20<br>Redis Stack 索引</div>
+        </div>
+        <div class="rag-arrow reveal delay-3">→</div>
+        <div class="rag-node reveal delay-4">
+          <div class="rag-node-num">4</div>
+          <div class="rag-node-name">RRF 融合</div>
+          <div class="rag-node-detail">k = 60<br>排序融合</div>
+        </div>
+        <div class="rag-arrow reveal delay-4">→</div>
+        <div class="rag-node reveal delay-1">
+          <div class="rag-node-num">5</div>
+          <div class="rag-node-name">重排</div>
+          <div class="rag-node-detail">cross-encoder<br>top-5 精排</div>
+        </div>
+        <div class="rag-arrow reveal delay-1">→</div>
+        <div class="rag-node reveal delay-2">
+          <div class="rag-node-num">6</div>
+          <div class="rag-node-name">Prompt 组装</div>
+          <div class="rag-node-detail">引用源注入<br>+ 兜底分支</div>
+        </div>
+        <div class="rag-arrow reveal delay-2">→</div>
+        <div class="rag-node reveal rag-node-final reveal delay-3">
+          <div class="rag-node-num" style="background:linear-gradient(135deg,#3fb950,#56d364);">✓</div>
+          <div class="rag-node-name">DeepSeek API</div>
+          <div class="rag-node-detail">命中率 84%<br>P99 1.2s</div>
+        </div>
+      </div>
+
+      <!-- 关键参数说明 -->
+      <div class="rag-params">
+        <div class="rag-param reveal delay-1">
+          <div class="rag-param-k">分块大小</div>
+          <div class="rag-param-v">512 token · 重叠 64</div>
+          <div class="rag-param-note">太小丢上下文，太大稀释语义</div>
+        </div>
+        <div class="rag-param reveal delay-2">
+          <div class="rag-param-k">RRF k 值</div>
+          <div class="rag-param-v">k = 60</div>
+          <div class="rag-param-note">k 大→保守融合，k 小→偏向 top 排名</div>
+        </div>
+        <div class="rag-param reveal delay-3">
+          <div class="rag-param-k">重排候选</div>
+          <div class="rag-param-v">top-20 → top-5</div>
+          <div class="rag-param-note">超过 20 条重排会超时（实测 >200ms）</div>
+        </div>
+        <div class="rag-param reveal delay-4">
+          <div class="rag-param-k">评测集</div>
+          <div class="rag-param-v">200 条 QA</div>
+          <div class="rag-param-note">「同源同分布」构建，跟线上 query 分布一致</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 模型 & API 实战 ============ -->
+    <div class="ai-block reveal">
+      <div class="ai-block-title">
+        <span class="ai-block-emoji">🎛️</span> 模型 & API 实战经验
+        <span class="ai-block-tag">竞品调研 + 个人项目</span>
+      </div>
+      <div class="ai-block-desc">
+        实打实对比过 5+ 款大模型，知道各自优缺点和适用场景。不是只会调一个 API。
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem;">
+        <span style="padding:0.35rem 0.9rem;background:rgba(88,166,255,0.12);border:1px solid rgba(88,166,255,0.3);border-radius:20px;color:#58a6ff;font-size:0.82rem;font-weight:600;">DeepSeek · 主力 RAG</span>
+        <span style="padding:0.35rem 0.9rem;background:rgba(163,113,247,0.12);border:1px solid rgba(163,113,247,0.3);border-radius:20px;color:#a371f7;font-size:0.82rem;font-weight:600;">通义千问 · 长上下文</span>
+        <span style="padding:0.35rem 0.9rem;background:rgba(22,193,255,0.12);border:1px solid rgba(22,193,255,0.3);border-radius:20px;color:#16c1ff;font-size:0.82rem;font-weight:600;">豆包 · 字节搜商</span>
+        <span style="padding:0.35rem 0.9rem;background:rgba(247,120,186,0.12);border:1px solid rgba(247,120,186,0.3);border-radius:20px;color:#f778ba;font-size:0.82rem;font-weight:600;">Kimi · PDF 强</span>
+        <span style="padding:0.35rem 0.9rem;background:rgba(255,123,114,0.12);border:1px solid rgba(255,123,114,0.3);border-radius:20px;color:#ff7b72;font-size:0.82rem;font-weight:600;">文心一言 · 搜索增强</span>
+      </div>
+      <div class="api-eng reveal delay-1" style="margin-top:1rem;">
+        <div class="api-eng-title">⚙️ API 工程化（踩过的 4 类坑）</div>
+        <div class="api-eng-grid" style="grid-template-columns:repeat(4,1fr);">
+          <div class="api-item"><div class="api-item-k">限流 429</div><div class="api-item-v">指数退避 + 令牌桶</div></div>
+          <div class="api-item"><div class="api-item-k">超时降级</div><div class="api-item-v">兜底模板 + 异步重试</div></div>
+          <div class="api-item"><div class="api-item-k">重复请求</div><div class="api-item-v">幂等 key + Redis 去重</div></div>
+          <div class="api-item"><div class="api-item-k">成本控制</div><div class="api-item-v">token 预算 + query 缓存</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ Prompt 实战（精简） ============ -->
+    <div class="ai-block reveal">
+      <div class="ai-block-title">
+        <span class="ai-block-emoji">✍️</span> Prompt 三层实战原则
+        <span class="ai-block-tag">RAG 项目 + 工作实践</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem;">
+        <div style="background:rgba(22,27,34,0.5);border:1px solid rgba(88,166,255,0.2);border-radius:12px;padding:1rem;">
+          <div style="font-weight:700;color:#58a6ff;margin-bottom:0.35rem;">🎭 角色锚定</div>
+          <div style="font-size:0.85rem;color:#8b949e;">先给模型一个明确身份（"你是笔记本导购专家"），而不是"你是 AI"。</div>
+        </div>
+        <div style="background:rgba(22,27,34,0.5);border:1px solid rgba(163,113,247,0.2);border-radius:12px;padding:1rem;">
+          <div style="font-weight:700;color:#a371f7;margin-bottom:0.35rem;">📐 输出约束 + 兜底</div>
+          <div style="font-size:0.85rem;color:#8b949e;">给 JSON Schema 或 Markdown 结构，加"不知道时说不知道"，禁止幻觉。</div>
+        </div>
+        <div style="background:rgba(22,27,34,0.5);border:1px solid rgba(247,120,186,0.2);border-radius:12px;padding:1rem;">
+          <div style="font-weight:700;color:#f778ba;margin-bottom:0.35rem;">📎 引用源注入</div>
+          <div style="font-size:0.85rem;color:#8b949e;">RAG 里把召回片段作为 System Prompt 上下文，让模型"基于材料回答"。</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ AI 评估方法论 ============ -->
+    <div class="ai-block reveal">
+      <div class="ai-block-title">
+        <span class="ai-block-emoji">📐</span> AI 评估方法论（来自大厂团队）
+        <span class="ai-block-tag">参与过完整评估流程</span>
+      </div>
+      <div class="ai-block-desc">
+        很多人说"AI 效果好"但说不出怎么算的。我参与的团队有一套完整的评估体系——不是感觉，是打分。
+      </div>
+
+      <!-- 评估维度 -->
+      <div class="eval-matrix">
+        <div class="eval-type">
+          <div class="eval-type-title">单轮评估（4 维度）</div>
+          <div class="eval-dims">
+            <div class="eval-dim reveal delay-1">
+              <div class="eval-dim-name">🎯 准确性</div>
+              <div class="eval-dim-desc">回答是否与知识库一致，有没有幻觉</div>
+            </div>
+            <div class="eval-dim reveal delay-2">
+              <div class="eval-dim-name">🔗 相关性</div>
+              <div class="eval-dim-desc">回答是否紧扣用户问题，有没有答非所问</div>
+            </div>
+            <div class="eval-dim reveal delay-3">
+              <div class="eval-dim-name">📚 全面性</div>
+              <div class="eval-dim-desc">该覆盖的信息有没有覆盖，有没有遗漏关键点</div>
+            </div>
+            <div class="eval-dim reveal delay-4">
+              <div class="eval-dim-name">✨ 可读性</div>
+              <div class="eval-dim-desc">表达是否通顺自然，有没有语病或机器味</div>
+            </div>
+          </div>
+        </div>
+        <div class="eval-type">
+          <div class="eval-type-title">多轮评估（4 维度）</div>
+          <div class="eval-dims">
+            <div class="eval-dim reveal delay-1">
+              <div class="eval-dim-name">🧠 长短期记忆</div>
+              <div class="eval-dim-desc">能不能记住上文提到的产品/偏好</div>
+            </div>
+            <div class="eval-dim reveal delay-2">
+              <div class="eval-dim-name">🎭 多意图识别</div>
+              <div class="eval-dim-desc">一轮对话里有没有多个需求点，能不能都处理</div>
+            </div>
+            <div class="eval-dim reveal delay-3">
+              <div class="eval-dim-name">🏁 任务完成度</div>
+              <div class="eval-dim-desc">整个会话结束时，用户的问题有没有被解决</div>
+            </div>
+            <div class="eval-dim reveal delay-4">
+              <div class="eval-dim-name">🌊 多轮流畅性</div>
+              <div class="eval-dim-desc">上下文切换是否自然，有没有跳戏</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 评分制 + 评测集 -->
+      <div class="eval-bottom">
+        <div class="eval-item reveal delay-1">
+          <div class="eval-item-icon">📊</div>
+          <div class="eval-item-content">
+            <div class="eval-item-title">0 ~ 2 分三档评分制</div>
+            <div class="eval-item-desc">每个维度单独打分，0=差 / 1=一般 / 2=好。取平均分 + 一票否决（准确性 0 直接打回去）</div>
+          </div>
+        </div>
+        <div class="eval-item reveal delay-2">
+          <div class="eval-item-icon">📦</div>
+          <div class="eval-item-content">
+            <div class="eval-item-title">v1.2 评测集</div>
+            <div class="eval-item-desc">200 条单轮 + 50 条多轮，遵循「同源同分布」构建原则（query 分布跟线上一致）</div>
+          </div>
+        </div>
+        <div class="eval-item reveal delay-3">
+          <div class="eval-item-icon">🔄</div>
+          <div class="eval-item-content">
+            <div class="eval-item-title">迭代闭环</div>
+            <div class="eval-item-desc">每周 badcase 归因 → 定位根因（知识缺失/召回不准/意图偏差/兜底生硬）→ 推研发修复 → 下周末再评</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ 联系我 ============ -->
+<section>
+  <div class="container">
+    <div class="contact-section reveal">
+      <div class="contact-inner">
+        <h2 class="contact-title">正在找 <span class="gradient-text">实习 & 全职机会</span></h2>
+        <p class="contact-sub">2027 届本科 · 12 月中可即到岗 · 优先 AI 应用后端 / AI 解决方案方向</p>
+        <div class="contact-buttons">
+          <a href="resume.html" class="btn btn-primary">📄 看我的简历</a>
+          <button class="btn btn-ghost" data-open-contact>✉️ 发邮件给我</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 邮件弹窗 ============ -->
+<div class="modal-overlay" id="contactModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <span class="modal-title">📮 联系邮箱</span>
+      <button class="modal-close" data-close-contact>✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="email-display">
+        <span class="email-text">zjx2672051585@163.com</span>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="copyEmailBtn">📋 复制邮箱</button>
+        <a href="mailto:zjx2672051585@163.com" class="btn btn-ghost">🖥️ 打开邮件客户端</a>
+      </div>
+      <div class="copy-toast" id="copyToast">✅ 已复制到剪贴板</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 秦风 · Made with ❤️ HTML/CSS · Deployed on GitHub Pages</div>
+    <div class="social-links">
+      <a href="mailto:zjx2672051585@163.com">📧 Email</a>
+      <a href="https://github.com/your-github" target="_blank">💼 GitHub</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

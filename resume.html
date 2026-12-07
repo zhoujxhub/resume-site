@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>简历 · 秦风</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📋</text></svg>">
+</head>
+<body>
+
+<!-- 开场动画遮罩 -->
+<div class="intro-mask" id="introMask">
+  <div class="intro-logo">
+    <svg viewBox="0 0 100 100" class="intro-svg">
+      <defs>
+        <linearGradient id="introGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1"/>
+          <stop offset="100%" style="stop-color:#a371f7;stop-opacity:1"/>
+        </linearGradient>
+      </defs>
+      <circle cx="50" cy="50" r="42" fill="none" stroke="url(#introGrad)" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="50" cy="50" r="28" fill="none" stroke="#24292f" stroke-width="2" stroke-dasharray="4 6"/>
+      <text x="50" y="58" text-anchor="middle" font-size="22" font-weight="800" fill="url(#introGrad)">秦</text>
+    </svg>
+  </div>
+  <div class="intro-ring"></div>
+  <div class="intro-ring r2"></div>
+  <div class="intro-text">加载中 · LOADING</div>
+</div>
+
+<div id="scroll-progress"></div>
+<canvas id="particles"></canvas>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">秦风<span>.</span>dev</div>
+    <ul class="nav-links">
+      <li><a href="index.html">🏠 实习故事</a></li>
+      <li><a href="resume.html">📄 简历</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero" style="padding: 5rem 0 2.5rem;">
+  <div class="container hero-inner" style="flex-direction: column; text-align: center;">
+    <div class="hero-badge">📄 4 份定制版简历 · 按岗位选</div>
+    <h1 style="font-size: 2.2rem;">秦风 · <span class="gradient-text">AI 应用后端 / AI 解决方案</span></h1>
+    <p class="hero-sub" style="margin: 0.6rem auto 0; max-width: 500px;">2027 届本科 · 可即到岗 · 实习 / 全职均可</p>
+  </div>
+</section>
+
+<section style="padding: 2.5rem 0 4rem;">
+  <div class="container">
+
+    <!-- Tab -->
+    <div class="resume-tabs reveal" data-tabs>
+      <button data-tab-btn="ai-backend" class="active">AI 应用后端 ⭐</button>
+      <button data-tab-btn="ai-solution">AI 解决方案 ⭐</button>
+      <button data-tab-btn="java-backend">Java 后端（保底）</button>
+      <button data-tab-btn="ai-product">AI 产品（保底）</button>
+    </div>
+
+    <div data-tab-panel="ai-backend" class="tab-panel active">
+      <div class="resume-iframe-wrap">
+        <div class="resume-panel-head">
+          <span class="resume-panel-title">AI 应用后端核心版（推荐投岗）</span>
+          <a href="assets/resume/简历_AI应用后端_核心版.pdf" download class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.82rem;">⬇️ 下载 PDF</a>
+        </div>
+        <iframe class="resume-iframe" src="assets/resume/简历_AI应用后端_核心版.pdf"></iframe>
+      </div>
+    </div>
+
+    <div data-tab-panel="ai-solution" class="tab-panel">
+      <div class="resume-iframe-wrap">
+        <div class="resume-panel-head">
+          <span class="resume-panel-title">AI 解决方案核心版（推荐投岗）</span>
+          <a href="assets/resume/简历_AI解决方案_核心版.pdf" download class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.82rem;">⬇️ 下载 PDF</a>
+        </div>
+        <iframe class="resume-iframe" src="assets/resume/简历_AI解决方案_核心版.pdf"></iframe>
+      </div>
+    </div>
+
+    <div data-tab-panel="java-backend" class="tab-panel">
+      <div class="resume-iframe-wrap">
+        <div class="resume-panel-head">
+          <span class="resume-panel-title">Java 后端保底版</span>
+          <a href="assets/resume/简历_Java后端_保底版.pdf" download class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.82rem;">⬇️ 下载 PDF</a>
+        </div>
+        <iframe class="resume-iframe" src="assets/resume/简历_Java后端_保底版.pdf"></iframe>
+      </div>
+    </div>
+
+    <div data-tab-panel="ai-product" class="tab-panel">
+      <div class="resume-iframe-wrap">
+        <div class="resume-panel-head">
+          <span class="resume-panel-title">AI 产品保底版</span>
+          <a href="assets/resume/简历_AI产品_保底版.pdf" download class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.82rem;">⬇️ 下载 PDF</a>
+        </div>
+        <iframe class="resume-iframe" src="assets/resume/简历_AI产品_保底版.pdf"></iframe>
+      </div>
+    </div>
+
+    <!-- 说明卡 -->
+    <div style="display:grid; gap:1rem; margin-top:1.5rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+      <div class="card glow-card reveal">
+        <div class="card-icon">📌</div>
+        <div class="card-label">选择指南</div>
+        <div style="font-size:0.88rem; color:#57606a; line-height:1.9;">
+          <p><b style="color:#0969da;">⭐ AI 应用后端 / AI 解决方案</b> → 优先投，岗位多、竞争小，你的所有素材都能 100% 用上</p>
+          <p><b>Java 后端</b> → 投纯后端岗（电商后端、基础架构）</p>
+          <p><b>AI 产品</b> → 多方向投递时备用</p>
+        </div>
+      </div>
+      <div class="card glow-card reveal" style="background:linear-gradient(135deg, #fffbea, #fff); border-color:#e6b422;">
+        <div class="card-icon" style="background:linear-gradient(135deg,#fff3cd,#fff); border-color:#f0c674;">⚠️</div>
+        <div class="card-label" style="color:#b07400;">数字说明</div>
+        <div style="font-size:0.88rem; color:#57606a; line-height:1.9;">
+          <p>简历里的数字（1300+ badcase、200 条评测集、命中率 61%→84%）均来自大厂 AI 团队真实文档。</p>
+          <p>面试被追问时能如实回答具体口径。不确定的数字不会写进简历。</p>
+        </div>
+      </div>
+      <div class="card glow-card reveal">
+        <div class="card-icon">🎯</div>
+        <div class="card-label">面试准备</div>
+        <div style="font-size:0.88rem; color:#57606a; line-height:1.9;">
+          <p>4 份面试题库已备好（共 125 题），按岗位选对应那份刷。项目深挖 19 题要练到不看稿也能讲顺。</p>
+          <p>面试前 2 天突击八股，项目题必须每天练 30 分钟。</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 秦风 · Made with HTML/CSS · Deployed on GitHub Pages</div>
+    <div class="social-links">
+      <a href="mailto:zjx2672051585@163.com">📧 Email</a>
+      <a href="https://github.com/your-github" target="_blank">💼 GitHub</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
